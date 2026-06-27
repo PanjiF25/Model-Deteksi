@@ -1,0 +1,24 @@
+{
+  "img_size": 224,
+  "batch_size": 32,
+  "epochs": 10,
+  "fine_tune_epochs": 5,
+  "learning_rate": 0.0003,
+  "fine_tune_learning_rate": 1e-05,
+  "labels": [
+    "has_sunglasses",
+    "has_hat",
+    "has_mask"
+  ],
+  "model_architecture": "MobileNetV2 Transfer Learning with internal preprocess_input",
+  "preprocessing_policy": "Pass raw RGB images in [0, 255]; preprocess_input is inside the model.",
+  "test_metrics": {
+    "loss": 0.04246514290571213,
+    "compile_metrics": 0.986842155456543
+  },
+  "thresholds": {
+    "has_sunglasses": 0.35,
+    "has_hat": 0.15,
+    "has_mask": 0.5
+  }
+}
